@@ -48,7 +48,7 @@ su - username
 
 For logout: exit
 
-How to clean on?
+How to clean all?
 remove user: sudo deluser --remove-home username
 remove group: sudo groupdel groupname
 remove dir has content in it: rm -r /tmp/team
